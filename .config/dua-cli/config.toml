@@ -1,0 +1,5 @@
+[keys]
+sort_by_size = "s"
+sort_by_name = "n"
+sort_by_count = "c"
+sort_by_mtime = "m"
