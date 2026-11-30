@@ -15,7 +15,7 @@ edit = [
 	{ run = 'code "$@"', orphan = true },
 ]
 play = [
-	{ run = 'mpv --force-window "$@"' },
+	{ run = 'mpv %s', orphan = true, desc = "Play with mpv", for = "unix" },
 	{ run = 'iina --no-stdin "$@"' },
 	{ run = '''mediainfo "$1"; echo "Press enter to exit"; read''', block = true, desc = "Show media info" }
 ]
@@ -35,10 +35,19 @@ for  = "linux"
 desc = "Set as wallpaper"
 orphan = true
 
-
 [[open.prepend_rules]]
 mime = "image/*"
 use  = [ "set-wallpaper", "open" ]
+
+[[open.prepend_rules]]
+mime = "video/*"
+use  = [ "play" ]
+
+[[open.prepend_rules]]
+url = "*.{mkv,mp4,webm,avi,mov,flv,wmv,m4v,ts,mpg,mpeg,3gp,ogv}"
+use = [ "play", "reveal" ]
+
+
 
 [tasks]
 image_alloc = 0
