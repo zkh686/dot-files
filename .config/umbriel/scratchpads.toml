@@ -1,0 +1,20 @@
+
+[[scratchpad]]
+name = "kitty-scratchpad"
+spawn_when_empty = "kitty -T kitty-scratchpad"
+
+[[scratchpad]]
+name = "foot-yazi"
+spawn_when_empty = "foot -T 'foot-yazi' -e yazi"
+
+[[scratchpad]]
+name = "foot-btop"
+spawn_when_empty = "foot -T 'foot-btop' -e btop"
+
+[[scratchpad]]
+name = "obsidian"
+spawn_when_empty = "obsidian"
+
+[[scratchpad]]
+name = "ai-scratchpad"
+spawn_when_empty = "firefox --name ai-scratchpad http://localhost:11435/ui"

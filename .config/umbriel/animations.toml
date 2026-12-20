@@ -1,0 +1,8 @@
+[animation]
+enabled = true
+duration_ms = 200
+curve = "easeout"
+
+[animation.windows_in]
+style = "popin"
+scale = 0.85

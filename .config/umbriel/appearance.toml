@@ -1,0 +1,11 @@
+[appearance]
+prefer_no_csd = true
+border_width = 2        # inner border width (logical px, default: 2)
+outer_border_width = 0  # optional outer ring width (logical px, default: 0)
+corner_radius = 10      # 0 keeps corners square
+corner_shape = "smooth" # "smooth" or "circular"
+
+[colors.border]
+focused = "#7AA3FFFF"
+unfocused = "#292933FF"
+outer = "#1A1A1FFF"

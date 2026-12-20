@@ -1,0 +1,25 @@
+[include]
+files = [
+  "outputs.toml",
+  "appearance.toml",
+  "rules.toml",
+  "scratchpads.toml",
+  "keybinds.toml",
+  "animations.toml",
+  "cursor.toml"
+]
+
+
+[general]
+
+autostart = [
+    "noctalia",
+    "foot --server",
+    "vicinae server",
+    "~/.config/scripts/mangoconky.sh"
+]
+
+mod_key = "Super"
+
+[workspaces]
+cross_output_switch = "focus"

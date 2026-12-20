@@ -1,0 +1,15 @@
+[[window_rule]]
+match.app_id = "^foot$"
+corner_radius = 0
+
+[[window_rule]]
+match.app_id = "^kitty$"
+corner_radius = 0
+
+[[window_rule]]
+match.app_id = "^vicinae$"
+corner_radius = 0
+
+[[window_rule]]
+match.app_id = "^firefox$"
+corner_radius = 0
